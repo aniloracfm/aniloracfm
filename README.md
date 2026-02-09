@@ -2,18 +2,19 @@
 
 ## 👩🏻 About Me
 - 🎓 Bachelor's Degree in Computer Science
-- 🎲 Future Data Engineer and DataOps Engineer
+- SAP/ABAP Developer
+- 🎲 Future Machine Learning System Engineer
 
 
 
 ## 🔨 I'm currently..
-- Working on Data Analysis and as an SAP/ABAP developer 
+- I work as a software engineer, focusing on mlops and as an ABAP/SAP freelancer
 
 ## 🖤 I love ..
-- ☕ coffee 
-- 🏋🏻‍♀️sports (crossfit and running)
-- 🎞️horror and mystery film
-- 🎮games (mainly RE and RDR2)
+- ☕  coffee 
+- 🏋🏻‍♀️ sports (crossfit and running)
+- 🎞️ horror and mystery film
+- 🎮 games (mainly RE and RDR2)
 
 
 ## Redes 👇🏻👩🏻
