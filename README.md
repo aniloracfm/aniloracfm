@@ -1,4 +1,4 @@
-# Hi Folks! I'm Ana Carolina Machado 👋🏻
+# Hi Folks! I'm Carolina Machado 👋🏻
 
 ## 👩🏻 About Me
 - 🎓 Bachelor's Degree in Computer Science
