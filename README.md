@@ -8,7 +8,7 @@
 
 
 ## 🔨 I'm currently..
-- I work as a software engineer, focusing on mlops and as an ABAP/SAP freelancer
+- I work as a software engineer, focusing on MLPlatform and as an ABAP/SAP freelancer
 
 ## 🖤 I love ..
 - ☕  coffee 
