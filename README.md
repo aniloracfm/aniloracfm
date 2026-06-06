@@ -1,9 +1,9 @@
 # Hi Folks! I'm Carolina Machado 👋🏻
 
 ## 👩🏻 About Me
-- 🎓 Bachelor's Degree in Computer Science
+- 🎓 Bachelor's Degree in Software Engineer
 - SAP/ABAP Developer
-- 🎲 Future Machine Learning System Engineer
+- 🎲 Future System Engineer
 
 
 
