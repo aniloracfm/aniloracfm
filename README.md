@@ -16,7 +16,7 @@ Atualmente atuo na construção e manutenção de plataformas e automações par
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
 **Linguagens & Backend:**
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
@@ -40,7 +40,7 @@ Atualmente atuo na construção e manutenção de plataformas e automações par
   
 ---
 
-### 📬 Conecte-se comigo
+### Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/acfmachado/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anilorac_f/)
