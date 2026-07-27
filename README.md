@@ -1,18 +1,11 @@
-# Olá! Eu Carolina Machado 👋
+# Olá! Eu sou Carolina Machado 👋
 
-Eng de Software | ML Platform | Infraestrutura & Sistemas
+**Engenheira de Software | Platform Engineering | MLOps**
 
-Engenheira de Software em transição/foco para **Platform Engineering, DevOps e SRE**. 
-Atualmente atuo na construção e manutenção de plataformas e automações para **MLOps (ML Systems Engineering)**, abstraindo infraestrutura complexa e melhorando a experiência de desenvolvimento.
 
----
+Engenheira de Software com mais de 4 anos de experiência como ABAP - SAP. Atualmente atuo como MLOps, desenvolvendo uma plataforma que simplifica a produtização de modelos de Machine Learning e abstrai etapas de infraestrutura para cientistas de dados e engenheiros de Machine Learning.
 
-### Sobre mim
-
-- 🎓 Graduanda em **Engenharia de Software**.
-- ⚙️ **Experiência Profissional:** +4 anos como desenvolvedora ABAP e atuação atual em **ML Platform Engineering** (Python, Docker, GCP Vertex AI).
-- 🎯 **Foco de Carreira:** Arquitetura de Plataformas, automação de CI/CD, observabilidade e infraestrutura em nuvem.
-- 📍 Rio de Janeiro, Brasil.
+Meu foco está em Platform Engineering, Developer Experience (DevEx), Cloud Computing, DevOps e Site Reliability Engineering (SRE), com interesse no desenvolvimento de serviços, ferramentas e abstrações utilizando Go (Golang).
 
 ---
 
@@ -44,8 +37,10 @@ Atualmente atuo na construção e manutenção de plataformas e automações par
 
 ---
 
-### Além do Código
+### Sobre mim
 
+- 🎓  Graduanda em Engenharia de Software - Infnet
+- 📍 Rio de Janeiro, RJ.
 - ☕ Movida a café.
 - 🏋️‍♀️ Pratico (tento) **CrossFit** e corrida.
 - 🎬 Adoro ficção científica, mistério e terror.
