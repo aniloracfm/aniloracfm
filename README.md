@@ -1,11 +1,11 @@
 # Olá! Eu sou Carolina Machado 👋
 
-**Engenheira de Software | Platform Engineering | MLOps**
+**Software Emgineer | Platform Engineer | Backend Developer**
 
 
-Engenheira de Software com mais de 4 anos de experiência como ABAP - SAP. Atualmente atuo como MLOps, desenvolvendo uma plataforma que simplifica a produtização de modelos de Machine Learning e abstrai etapas de infraestrutura para cientistas de dados e engenheiros de Machine Learning.
+Engenheira de Software com mais de 4 anos de experiência em SAP/ABAP. Atualmente atuo em MLOps, desenvolvendo uma plataforma que simplifica a produtização de modelos de Machine Learning e abstrai etapas de infraestrutura para cientistas de dados e engenheiros de ML.
 
-Meu foco está em Platform Engineering, Developer Experience (DevEx), Cloud Computing, DevOps e Site Reliability Engineering (SRE), com interesse no desenvolvimento de serviços, ferramentas e abstrações utilizando Go (Golang).
+Tenho como foco e preferência de atuação as áreas de **Backend Development**, **Platform Engineering** e **Cloud Engineering**, com **Go** e **Java**.
 
 ---
 
@@ -51,5 +51,3 @@ Meu foco está em Platform Engineering, Developer Experience (DevEx), Cloud Comp
 ### Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/acfmachado/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anilorac_f/)
-[![X / Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/carolinanaf)
