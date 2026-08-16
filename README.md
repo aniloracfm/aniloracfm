@@ -1,6 +1,6 @@
 # Olá! Eu sou Carolina Machado 👋
 
-**Software Emgineer | Platform Engineer | Backend Developer**
+**Software Engineer | Platform Engineer | Backend Developer**
 
 
 Engenheira de Software com mais de 4 anos de experiência em SAP/ABAP. Atualmente atuo em MLOps, desenvolvendo uma plataforma que simplifica a produtização de modelos de Machine Learning e abstrai etapas de infraestrutura para cientistas de dados e engenheiros de ML.
